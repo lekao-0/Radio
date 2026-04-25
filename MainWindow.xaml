@@ -10,7 +10,6 @@
             <RowDefinition Height="Auto"/>
         </Grid.RowDefinitions>
 
-        <!-- Поле для ввода URL -->
         <TextBox x:Name="UrlTextBox" 
                  Grid.Row="0" 
                  Margin="0,0,0,10" 
@@ -18,7 +17,6 @@
                  VerticalContentAlignment="Center"
                  Text="http://stream.live.vc.bbcmedia.co.uk/bbc_world_service"/>
 
-        <!-- Кнопки -->
         <StackPanel Grid.Row="1" 
                     Orientation="Horizontal" 
                     HorizontalAlignment="Center">
