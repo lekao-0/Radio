@@ -21,8 +21,6 @@ namespace Sandbox2
                 string url = UrlTextBox.Text.Trim();
 
                 StopPlayback();
-
-                // Используем WasapiOut вместо WaveOutEvent
                 reader = new MediaFoundationReader(url);
                 waveOut = new WasapiOut();
                 waveOut.Init(reader);
