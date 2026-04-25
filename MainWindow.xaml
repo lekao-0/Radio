@@ -15,7 +15,7 @@
                  Margin="0,0,0,10" 
                  Height="30" 
                  VerticalContentAlignment="Center"
-                 Text="http://stream.live.vc.bbcmedia.co.uk/bbc_world_service"/>
+                 Text=""/>
 
         <StackPanel Grid.Row="1" 
                     Orientation="Horizontal" 
